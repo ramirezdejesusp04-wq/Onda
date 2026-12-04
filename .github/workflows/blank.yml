@@ -25,11 +25,11 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
+        working-directory: ./Onda
         run: gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Onda-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
-
+          path: Onda/app/build/outputs/apk/debug/app-debug.apk
